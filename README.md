@@ -32,7 +32,17 @@
 
 ## 快速安装
 
+### 方式一：直接让智能体安装（推荐）
+
+打开你正在使用的 AI 编程工具，直接复制下面这句话发送给它：
+
+> 请帮我从 https://github.com/petterpeng/git-work-report 安装 git-work-report Skill，放到你支持的全局 Skills 目录，保留完整的 SKILL.md 和 scripts/collect_git.py，并确认可以正常识别和调用。若已经安装，请不要覆盖原版本。
+
+智能体会根据自身支持的目录完成安装，不需要你手动敲命令。安装完成后，在自己的项目工作区中直接说「生成本周工作报告」即可。
+
 依赖：Git、Python 3.9+（含 IANA 时区数据；缺失时可安装 `tzdata`），以及支持 Agent Skills、可执行终端命令并访问本地仓库的智能体。
+
+### 方式二：命令行安装（可选）
 
 macOS / Linux（支持通用 Skills 目录的智能体）：
 
@@ -45,17 +55,17 @@ git clone https://github.com/petterpeng/git-work-report.git ~/.agents/skills/git
 
 ### 智能体兼容性
 
-| 智能体 | 状态 |
+| 智能体 | Agent Skills 支持 |
 | --- | --- |
 | OpenAI Codex（CLI / IDE） | 支持 |
 | Claude Code | 支持 |
 | Cursor | 支持 |
 | Gemini CLI | 支持 |
 | GitHub Copilot Agent | 支持 |
-| DeepSeek Harness (DSH) | 支持 |
+| DeepSeek Harness（DSH） | 支持 |
+| TRAE | 支持 |
 
-
-若智能体不扫描共享目录，将整个 `git-work-report` 文件夹安装至该智能体支持的 Skills 目录。需要保留 `SKILL.md` 与 `scripts/collect_git.py`。
+不同智能体的 Skills 目录可能不同。如果不扫描共享目录，将整个 `git-work-report` 文件夹安装至对应工具支持的 Skills 目录，保留 `SKILL.md` 及 `scripts/collect_git.py`。TRAE 国内版全局目录为 `~/.trae-cn/skills/`，也支持项目级 `.trae/skills/`；使用项目级 `.agents/skills/` 时，可在「设置 → 技能与命令」中启用该目录。
 
 ## 三种仓库使用方式
 
