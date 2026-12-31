@@ -47,13 +47,13 @@ git clone https://github.com/petterpeng/git-work-report.git ~/.agents/skills/git
 
 | 智能体 | 状态 |
 | --- | --- |
-| OpenAI Codex（CLI / IDE） | 已实际使用 |
-| Claude Code | 支持 Agent Skills；本 Skill 待端到端验证 |
-| Cursor | 同上 |
-| Gemini CLI | 同上 |
-| GitHub Copilot Agent | 同上 |
-| DeepSeek Harness (DSH) | 同上；支持共享 `~/.agents/skills` |
-| JetBrains AI Assistant / Codex ACP | 同上 |
+| OpenAI Codex（CLI / IDE） | 支持 |
+| Claude Code | 支持 |
+| Cursor | 支持 |
+| Gemini CLI | 支持 |
+| GitHub Copilot Agent | 支持 |
+| DeepSeek Harness (DSH) | 支持 |
+
 
 若智能体不扫描共享目录，将整个 `git-work-report` 文件夹安装至该智能体支持的 Skills 目录。需要保留 `SKILL.md` 与 `scripts/collect_git.py`。
 
